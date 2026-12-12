@@ -1,0 +1,70 @@
+schema: claims/1
+package: htf-stable-pam
+claims:
+- id: htf-stable-pam/cube-criterion
+  decl: StablePAM.SectionFour.spatial_average_stable_iff
+  kind: theorem
+  summary: Weak convergence of the normalized cube average is equivalent to vanishing logarithmic budget.
+  file: StablePAM/Main/ManuscriptMain.lean
+  status: reusable
+- id: htf-stable-pam/eventual-upper
+  decl: StablePAM.SectionFour.eventual_window_wasserstein_upper
+  kind: theorem
+  summary: Eventual Wasserstein upper estimate under vanishing logarithmic budget.
+  file: StablePAM/Main/WindowWeakConvergence.lean
+  status: reusable
+- id: htf-stable-pam/two-sided
+  decl: StablePAM.SectionFour.two_sided_wasserstein_stable_noise
+  kind: theorem
+  summary: Two-sided Wasserstein bounds with a common compensated stable target.
+  file: StablePAM/Main/WassersteinTheorem.lean
+  status: reusable
+- id: htf-stable-pam/exact-order
+  decl: StablePAM.SectionFour.window_wasserstein_exact_order
+  kind: theorem
+  summary: The distance has the order of the budget when the lower-bound error is negligible.
+  file: StablePAM/Main/WindowWeakConvergence.lean
+  status: reusable
+- id: htf-stable-pam/box-convergence
+  decl: StablePAM.SectionFour.exists_rectangle_finite_dimensional_limit
+  kind: theorem
+  summary: Joint stable convergence for finite families of box averages and times.
+  file: StablePAM/Main/RectangleFiniteDimensional.lean
+  status: reusable
+- id: htf-stable-pam/box-process
+  decl: StablePAM.SectionFour.exists_rectangle_levy_process
+  kind: theorem
+  summary: Existence of a càdlàg stable Lévy process for each box.
+  file: StablePAM/Main/RectangleLevyProcess.lean
+  status: reusable
+- id: htf-stable-pam/box-exponent
+  decl: StablePAM.SectionFour.rectangle_increment_levy_exponent
+  kind: theorem
+  summary: Characteristic exponent of box increments with the stable Lévy measure.
+  file: StablePAM/Main/RectangleLevyProcess.lean
+  status: reusable
+- id: htf-stable-pam/box-independence
+  decl: StablePAM.SectionFour.rectangle_stable_process_independent
+  kind: theorem
+  summary: Independence of box processes for pairwise null intersections.
+  file: StablePAM/Noise/StableNoiseIndependence.lean
+  status: reusable
+- id: htf-stable-pam/mean-rate
+  decl: StablePAM.spatialMean_L1_rate
+  kind: theorem
+  summary: First-mean bound uniform over couplings up to one.
+  file: StablePAM/Corollaries/SpatialMeanRate.lean
+  status: reusable
+- id: htf-stable-pam/mean-limit
+  decl: StablePAM.spatialMean_law_of_large_numbers
+  kind: theorem
+  summary: Almost-sure and first-mean convergence for each fixed admissible coupling along real radii.
+  file: StablePAM/Main/SpatialLawOfLargeNumbers.lean
+  status: reusable
+- id: htf-stable-pam/finite-poisson-laplace
+  decl: HTFReview.finitePoissonLaplace
+  kind: theorem
+  summary: Laplace functional of a finite Poisson point measure, with its law given explicitly by the finite-configuration
+    mixture.
+  file: Solution.lean
+  status: reusable

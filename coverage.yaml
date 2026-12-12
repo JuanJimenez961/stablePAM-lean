@@ -1,0 +1,70 @@
+schema: coverage/1
+package: htf-stable-pam
+manuscript:
+  title: Heavy-tailed spatial fluctuations for the parabolic Anderson model with α-stable Lévy noise
+  version: unposted
+summary: The four introductory results concern the compensated cutoff-limit field. The Poisson Laplace functional
+  has a separate comparator challenge.
+rows:
+- paper:
+    number: Theorem 1.1
+    title: Stable fluctuation criterion
+    label: thm:main
+  class: inputs-supplied
+  claims:
+  - htf-stable-pam/cube-criterion
+  - htf-stable-pam/eventual-upper
+  inputs:
+  - An externally supplied noise is presented as an s-finite kernel satisfying the project’s Mecke identity at the
+    stable intensity.
+  note: The project constructs such a noise. The field is the limit of compensated Poisson cutoffs.
+- paper:
+    number: Theorem 1.2
+    title: Wasserstein bounds
+    label: thm:wasserstein-rates
+  class: inputs-supplied
+  claims:
+  - htf-stable-pam/two-sided
+  - htf-stable-pam/exact-order
+  inputs:
+  - An externally supplied noise is presented as an s-finite kernel satisfying the project’s Mecke identity at the
+    stable intensity.
+  note: The project constructs such a noise. The field is the limit of compensated Poisson cutoffs.
+- paper:
+    number: Corollary 1.3
+    title: Finite-dimensional convergence
+    label: cor:finite-dimensional
+  class: inputs-supplied
+  claims:
+  - htf-stable-pam/box-convergence
+  - htf-stable-pam/box-process
+  - htf-stable-pam/box-exponent
+  - htf-stable-pam/box-independence
+  inputs:
+  - An externally supplied noise is presented as an s-finite kernel satisfying the project’s Mecke identity at the
+    stable intensity.
+  note: The project constructs such a noise. The field is the limit of compensated Poisson cutoffs.
+- paper:
+    number: Corollary 1.4
+    title: Spatial law of large numbers
+    label: cor:spatial-lln
+  class: inputs-supplied
+  claims:
+  - htf-stable-pam/mean-rate
+  - htf-stable-pam/mean-limit
+  inputs:
+  - An externally supplied noise is presented as an s-finite kernel satisfying the project’s Mecke identity at the
+    stable intensity.
+  note: The project constructs such a noise. The field is the limit of compensated Poisson cutoffs.
+- paper:
+    number: Lemma 5.2
+    title: Killed-field survival identity
+    label: lem:killed
+  class: outside
+  note: The exact identification with Brownian survival remains open in Lean.
+- paper:
+    number: Lemma 5.3
+    title: Brownian exit form of localization
+    label: lem:localization
+  class: outside
+  note: The formal block argument proves a Gaussian error estimate from a heat-kernel barrier. The projection uses the spatial restriction over all times and a common interior distance.

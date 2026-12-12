@@ -71,7 +71,7 @@ theorem smoothedAbs_fourier_generator {μ : Measure ℝ} [IsProbabilityMeasure �
 
 namespace SectionFour
 
-/-- Equation (4.4) for f(x)=|x|, with the actual standard stable law, window clock, normalization
+/-- The backward equation in Lemma 4.1 for f(x)=|x|, with the actual standard stable law, window clock, normalization
 and compensated Lévy generator at every interior time and every spatial point. -/
 theorem smoothedAbs_backward_generator {μ : Measure ℝ} [IsProbabilityMeasure μ] {d : ℕ} (hd : 1 ≤ d)
     {α R t s : ℝ} (hμ : IsStandardStableLaw α μ) (ha : 1 < α) (ha2 : α < 2)

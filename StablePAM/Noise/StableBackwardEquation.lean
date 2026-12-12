@@ -110,7 +110,7 @@ theorem stableJumpDerivativeDensity_on_window {μ : Measure ℝ} [IsProbabilityM
   filter_upwards [ae_zero_of_deriv_abs_translates ht hσ H] with y hy
   exact sub_eq_zero.mp hy
 
-/-- Manuscript (4.4) for every 1-Lipschitz function, including arbitrary nonsmooth tests. -/
+/-- The backward equation in Lemma 4.1 for every 1-Lipschitz function, including arbitrary nonsmooth tests. -/
 theorem stableSmooth_backward_generator {μ : Measure ℝ} [IsProbabilityMeasure μ] {d : ℕ} (hd : 1 ≤ d)
     {α R t s : ℝ} (hμ : IsStandardStableLaw α μ) (ha : 1 < α) (ha2 : α < 2)
     (hR : windowClockRadius d α t ≤ R) (hs : s ∈ Ioo 0 t) {f : ℝ → ℝ} (hf : LipschitzWith 1 f) (x : ℝ) :

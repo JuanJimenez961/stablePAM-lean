@@ -46,7 +46,7 @@ theorem stableFourierWave_generator {μ : Measure ℝ} [IsProbabilityMeasure μ]
   exact congrArg L (mul_comm ..)
 
 namespace SectionFour
-/-- Equation (4.4) on both real Fourier modes, at every frequency and every interior time. -/
+/-- The backward equation in Lemma 4.1 on both real Fourier modes, at every frequency and every interior time. -/
 theorem stableFourierWave_backward_generator {μ : Measure ℝ} [IsProbabilityMeasure μ]
     {d : ℕ} (hd : 1 ≤ d) {α R t s : ℝ} (hμ : IsStandardStableLaw α μ) (ha : 1 < α) (ha2 : α < 2)
     (hR : windowClockRadius d α t ≤ R) (hs : s ∈ Ioo 0 t) (L : ℂ →L[ℝ] ℝ) (u x : ℝ) :
